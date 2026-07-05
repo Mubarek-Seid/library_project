@@ -9,7 +9,7 @@ constructor(title,author,pages,isRead){
      this.isRead = isRead;
      this.id = crypto.randomUUID();
 }
-BOOKS.prototype.toggleRead = function() {
+toggleRead(){
   this.isRead = !this.isRead;
 };}
 let myLibrary = [
