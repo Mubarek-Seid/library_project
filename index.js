@@ -1,6 +1,8 @@
+class BOOKS{
 
 
-function BOOKS(title,author,pages,isRead){
+
+constructor(title,author,pages,isRead){
     this.title = title;
     this.author = author;
     this.pages = pages;
@@ -9,7 +11,7 @@ function BOOKS(title,author,pages,isRead){
 }
 BOOKS.prototype.toggleRead = function() {
   this.isRead = !this.isRead;
-};
+};}
 let myLibrary = [
   new BOOKS("Atomic Habits", "James Clear", 320, true),
   new BOOKS("Rich Dad Poor Dad", "Robert Kiyosaki", 200, false)
